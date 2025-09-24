@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joshua Chow — UX Designer</title>
+  <meta name="description" content="Portfolio of Joshua Chow, UX Designer — mobile and web prototypes, case studies, and contact." />
+  <style>
+    :root{--bg:#0b0c0e;--card:#131418;--text:#e8e9ed;--muted:#b7bcc7;--accent:#5ac8fa;--ring:#5ac8fa33}
+    [data-theme="light"]{--bg:#ffffff;--card:#f5f7fb;--text:#0b0c0e;--muted:#444955;--accent:#007aff;--ring:#007aff22}
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;background:var(--bg); color:var(--text);line-height:1.5;}
+    a{color:var(--accent); text-decoration:none}
+    a:focus, button:focus{outline:2px solid var(--accent); outline-offset:2px}
+    .container{max-width:1100px; margin:0 auto; padding:24px}
+    header{position:sticky; top:0; backdrop-filter:saturate(180%) blur(12px); background:color-mix(in srgb, var(--bg) 85%, transparent); border-bottom:1px solid color-mix(in srgb, var(--text) 10%, transparent); z-index:40}
+    nav{display:flex; align-items:center; justify-content:space-between; gap:16px}
+    .brand{display:flex; gap:12px; align-items:center}
+    .brand .dot{width:10px; height:10px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 6px var(--ring)}
+    .navlinks{display:flex; gap:16px; flex-wrap:wrap}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; background:var(--card); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); border-radius:14px}
+    .btn:hover{border-color:color-mix(in srgb, var(--accent) 40%, transparent)}
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:24px; padding:36px 0}
+    .pill{display:inline-block; padding:6px 10px; border-radius:999px; background:var(--card); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); color:var(--muted)}
+    h1{font-size:clamp(28px,4.2vw,44px); line-height:1.1; margin:6px 0 10px}
+    .sub{color:var(--muted)}
+    .hero-card{background:var(--card); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); border-radius:18px; padding:18px}
+    .grid{display:grid; grid-template-columns:repeat(12, 1fr); gap:16px}
+    .card{grid-column:span 6; background:var(--card); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); border-radius:18px; overflow:hidden}
+    .card .thumb{aspect-ratio: 16/10; background:#191a1f; display:grid; place-items:center; color:var(--muted)}
+    .card .thumb img{width:100%; height:100%; object-fit:cover;}
+    .card .body{padding:16px}
+    .tag{display:inline-block; font-size:12px; color:var(--muted); border:1px solid color-mix(in srgb, var(--text) 15%, transparent); padding:4px 8px; border-radius:999px;}
+    .card h3{margin:10px 0 6px}
+    section{padding:24px 0}
+    section h2{font-size:22px; margin:0 0 12px}
+    .kvs{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+    ul{margin:6px 0; padding-left:18px}
+    .contact{display:flex; gap:8px; flex-wrap:wrap}
+    footer{padding:32px 0; color:var(--muted)}
+    @media (max-width: 900px){.hero{grid-template-columns:1fr;} .card{grid-column:span 12} .kvs{grid-template-columns:1fr}}
+    .skip{position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden}
+    .skip:focus{position:static; width:auto; height:auto; padding:8px; background:var(--accent); color:#fff; border-radius:12px}
+  </style>
+  <meta name="theme-color" content="#0b0c0e">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="container">
+      <nav aria-label="Main">
+        <div class="brand" aria-label="Joshua Chow, UX Designer">
+          <span class="dot" aria-hidden="true"></span>
+          <strong>Joshua Chow</strong>
+        </div>
+        <div class="navlinks">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container" tabindex="-1">
+    <section class="hero">
+      <div>
+        <span class="pill">User Experience Designer</span>
+        <h1>Hi, I’m Joshua—designing simple, human-centred products.</h1>
+        <p class="sub">I turn ideas into clear flows and friendly interfaces. I enjoy rapid sketching → wireframes → prototypes, with a focus on accessibility and clean visual hierarchy.</p>
+        <div class="contact" style="margin-top:12px">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn" href="mailto:arshiechow@gmail.com">Email</a>
+          <a class="btn" href="tel:+61415872382">Call</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p><strong>Based:</strong> Melbourne, VIC</p>
+        <p><strong>Focus:</strong> UX/UI • Mobile & Web • Prototyping • Accessibility</p>
+        <p><strong>Tools:</strong> Figma, Adobe (Ps/Ai), Maya, Unity</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected Work</h2>
+      <!-- 2025 -->
+      <h3 style="margin:6px 0 10px; color: var(--muted);">2025</h3>
+      <div class="grid">
+
+        <!-- 2025: FlowTrack (ADHD App) -->
+        <article class="card">
+          <div class="thumb"><img loading="lazy" src="images/adhd-app.png" alt="FlowTrack ADHD App screenshot"></div>
+          <div class="body">
+            <span class="tag">Mobile</span>
+            <h3>FlowTrack (ADHD App, WIP)</h3>
+            <p><strong>Problem:</strong> Many health trackers are overwhelming for ADHD users.<br>
+            <strong>Process:</strong> Proposed and iterated a lightweight app with prompts and group challenges.<br>
+            <strong>Outcome:</strong> A friendly tool to stay mindful and motivated without pressure.</p>
+            <p><a class="btn" href="adhd-app.html">View more</a></p>
+            <iframe loading="lazy" title="FlowTrack ADHD App Prototype" style="width:100%; height:400px; border:0" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/c8ycIoQ5xakyKcX5idOfdv/ADHD-App?node-id=1-2&starting-point-node-id=1%3A2"></iframe>
+          </div>
+        </article>
+
+        <!-- 2025: AI Content Scanner App -->
+        <article class="card">
+          <div class="thumb"><img loading="lazy" src="images/ai-app.jpg" alt="AI Content Scanner App screenshot"></div>
+          <div class="body">
+            <span class="tag">Mobile</span>
+            <h3>AI Content Scanner App</h3>
+            <p><strong>Problem:</strong> People struggle to know if what they see online is real.<br>
+            <strong>Process:</strong> Researched user pain points, designed live scanning, camera uploads, summaries.<br>
+            <strong>Outcome:</strong> A simple way to scan, verify, and understand why content is fake.</p>
+            <p><a class="btn" href="ai-app.html">View more</a></p>
+            <iframe loading="lazy" title="AI Content Scanner App Prototype" style="width:100%; height:400px; border:0" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/PzZeGqTS3UQAc59nqom7tQ/Untitled?node-id=143-517&starting-point-node-id=143%3A517"></iframe>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- 2024 -->
+      <h3 style="margin:24px 0 10px; color: var(--muted);">2024</h3>
+      <div class="grid">
+
+        <!-- 2024: Food Planning App -->
+        <article class="card">
+          <div class="thumb"><img loading="lazy" src="images/food-app.png" alt="Food Planning App screenshot"></div>
+          <div class="body">
+            <span class="tag">Mobile</span>
+            <h3>Food Planning App</h3>
+            <p><strong>Problem:</strong> Grocery planning was messy, jumping between recipes, lists, and meal prep.<br>
+            <strong>Process:</strong> Started with sketches and wireflows, then iterated into a high-fidelity prototype in Figma.<br>
+            <strong>Outcome:</strong> A smoother path from idea → list → cook, with accessible design and reduced friction.</p>
+            <p style="margin:10px 0 12px">
+              <a class="btn" href="food-planning.html">View more</a>
+            </p>
+            <iframe loading="lazy" title="Food Planning App Prototype" style="width:100%; height:400px; border:0" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/bdoF9tleZ0GjAC96leCaFv/UX_Friday_Food_Planning?node-id=3-5&starting-point-node-id=3%3A5"></iframe>
+          </div>
+        </article>
+
+        <!-- 2024: Canvas App Redesign -->
+        <article class="card">
+          <div class="thumb"><img loading="lazy" src="images/canvas-app.png" alt="Canvas App Redesign screenshot"></div>
+          <div class="body">
+            <span class="tag">Mobile</span>
+            <h3>Canvas App Redesign</h3>
+            <p><strong>Problem:</strong> The Canvas student app felt cluttered.<br>
+            <strong>Process:</strong> Restructured flows, tested usability, redesigned in Figma.<br>
+            <strong>Outcome:</strong> Improved readability and faster navigation for students.</p>
+            <p><a class="btn" href="canvas-app.html">View more</a></p>
+            <iframe loading="lazy" title="Canvas App Redesign Prototype" style="width:100%; height:400px; border:0" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/mtP3msxXjYKTv976JZVOpU/Untitled?node-id=1-2&starting-point-node-id=1%3A2"></iframe>
+          </div>
+        </article>
+
+        <!-- 2024: Loopdeloop Website -->
+        <article class="card">
+          <div class="thumb"><img loading="lazy" src="images/loopdeloop.png" alt="Loopdeloop Website screenshot"></div>
+          <div class="body">
+            <span class="tag">Web</span>
+            <h3>Loopdeloop Website</h3>
+            <p><strong>Problem:</strong> The original site design lacked clarity.<br>
+            <strong>Process:</strong> Researched user needs, created personas, redesigned the site in Figma.<br>
+            <strong>Outcome:</strong> A clean, accessible site with improved structure and flow.</p>
+            <p><a class="btn" href="loopdeloop.html">View more</a></p>
+            <iframe loading="lazy" title="Loopdeloop Website Prototype" style="width:100%; height:400px; border:0" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/BUpCbtHIWW1dPQiYom99DG/Untitled?node-id=60-44"></iframe>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- 2023 -->
+      <h3 style="margin:24px 0 10px; color: var(--muted);">2023</h3>
+      <div class="grid">
+
+        <!-- 2023: Amazon Website Redesign -->
+        <article class="card">
+          <div class="thumb"><img loading="lazy" src="images/amazon.png" alt="Amazon Website Redesign screenshot"></div>
+          <div class="body">
+            <span class="tag">Web</span>
+            <h3>Amazon Website Redesign</h3>
+            <p><strong>Problem:</strong> Amazon’s dense interface made browsing hard.<br>
+            <strong>Process:</strong> Applied design principles to restructure and improve accessibility.<br>
+            <strong>Outcome:</strong> A sleeker, easier-to-scan redesign focusing on usability.</p>
+            <p><a class="btn" href="amazon.html">View more</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="kvs">
+        <div>
+          <p>I’m a Melbourne-based UX designer who enjoys turning messy ideas into clean, usable flows. I like fast sketching, quick tests, and clear visual systems that get out of the way.</p>
+          <p>Tools I live in: Figma for structure and prototypes; Adobe for visuals; Maya & Unity when projects need 3D or interaction depth.</p>
+        </div>
+        <div class="hero-card">
+          <p><strong>Education</strong><br/>Bachelor of Design (Digital Media), RMIT<br/>Advanced Diploma of Digital Media, RMIT</p>
+          <p><strong>Interests</strong><br/>Mobile UX, accessibility, rapid prototyping, clean visual systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills & Tools</h2>
+      <div class="kvs">
+        <div>
+          <ul>
+            <li>UX/UI Design, Wireframing, Prototyping</li>
+            <li>User testing, Accessibility-minded design</li>
+            <li>Design systems and components</li>
+          </ul>
+        </div>
+        <div>
+          <ul>
+            <li>Figma</li>
+            <li>Adobe (Photoshop, Illustrator)</li>
+            <li>Maya, Unity</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="sub">Open to junior UX roles, internships, and collabs.</p>
+      <div class="contact">
+        <a class="btn" href="mailto:arshiechow@gmail.com">arshiechow@gmail.com</a>
+        <a class="btn" href="tel:+61415872382">+61 0415872382</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Joshua Chow. Built with plain HTML/CSS.</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

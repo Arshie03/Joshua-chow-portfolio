@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Planning App — Case Study | Joshua Chow</title>
+  <meta name="description" content="A narrative UX case study by Joshua Chow: discovery, task flow, sketches, wireflows, testing, iterations, and final prototype for a food planning app." />
+  <style>
+    :root{--bg:#0b0c0e;--card:#131418;--text:#e8e9ed;--muted:#b7bcc7;--accent:#5ac8fa}
+    [data-theme="light"]{--bg:#ffffff;--card:#f5f7fb;--text:#0b0c0e;--muted:#444955;--accent:#007aff}
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;background:var(--bg); color:var(--text); line-height:1.6}
+    a{color:var(--accent); text-decoration:none}
+    header{position:sticky; top:0; backdrop-filter:saturate(180%) blur(12px); background:color-mix(in srgb, var(--bg) 85%, transparent); border-bottom:1px solid color-mix(in srgb, var(--text) 10%, transparent); z-index:10}
+    .container{max-width:980px; margin:0 auto; padding:24px}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; background:var(--card); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); border-radius:14px}
+    h1{font-size:clamp(28px,4vw,40px); margin:12px 0}
+    h2{margin:22px 0 10px}
+    p.lead{color:var(--muted)}
+    .card{background:var(--card); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); border-radius:18px; padding:18px; margin:14px 0}
+    .heroimg{width:100%; border-radius:14px; object-fit:cover; margin:8px 0 16px}
+    figure{margin:0}
+    figcaption{color:var(--muted); font-size:14px; margin-top:6px}
+    img.caseimg{width:100%; height:auto; border-radius:12px; display:block}
+    .stack > figure{margin-bottom:14px}
+    .grid2{display:grid; grid-template-columns:1fr; gap:12px}
+    @media (min-width: 800px){ .grid2{grid-template-columns:1fr 1fr} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 24px">
+      <a class="btn" href="index.html">← Back to portfolio</a>
+      <strong>Food Planning App — Case Study</strong>
+      <a class="btn" href="https://www.figma.com/proto/bdoF9tleZ0GjAC96leCaFv/UX_Friday_Food_Planning?node-id=3-5&starting-point-node-id=3%3A5" target="_blank" rel="noopener">Open in Figma ↗</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Hero & Intro -->
+    <p class="lead">Redesigning a stressful, fragmented meal‑planning routine into a clear, friendly mobile flow.</p>
+    <h1>Food Planning App</h1>
+    <img class="heroimg" src="images/food-hero.jpg" alt="Final hero screens of the Food Planning app" />
+
+    <section class="card">
+      <h2>Introduction</h2>
+      <p>As a student, I felt how chaotic meal planning can be: empty fridge panic, cluttered recipe sites, YouTube ads, and messy notes. This case study shows how I turned that experience into a calmer <em>decide → plan → cook</em> flow through discovery, sketching, testing, and iteration.</p>
+    </section>
+
+    <!-- 2. Problem / Discovery (story with evidence) -->
+    <section class="card">
+      <h2>The problem</h2>
+      <div class="stack">
+        <figure>
+          <img class="caseimg" src="images/food-discovery-1-fridge.jpg" alt="Empty fridge with little or no food">
+          <figcaption><strong>Pressure:</strong> opening an almost‑empty fridge forces a quick decision.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-discovery-2-search-site.jpg" alt="Searching for recipes on a cluttered website">
+          <figcaption><strong>Clutter:</strong> recipe sites slow me down with pop‑ups and noisy layouts.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-discovery-3-youtube.jpg" alt="YouTube recipe page with a pre‑roll ad">
+          <figcaption><strong>Interruptions:</strong> pre‑roll ads get in the way of grabbing ingredients fast.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-discovery-4-notes.jpg" alt="Phone notes app used as a shopping list">
+          <figcaption><strong>Organisation:</strong> notes app lists are messy and easy to forget.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-discovery-5-leftovers.jpg" alt="Leftovers left unplanned in the fridge">
+          <figcaption><strong>Waste:</strong> leftovers aren’t planned into the week.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Task flow analysis -->
+    <section class="card">
+      <h2>Task flow</h2>
+      <figure>
+        <img class="caseimg" src="images/food-task-flow.png" alt="Task diagram showing current planning steps and pain points" />
+        <figcaption>I mapped my usual journey. Blue callouts highlight the most painful moments to target.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 4. Exploring solutions: mind map → crazy 8s → wireflows → paper prototypes -->
+    <section class="card">
+      <h2>Exploring solutions</h2>
+      <div class="stack">
+        <figure>
+          <img class="caseimg" src="images/food-mindmap.png" alt="Mind map of recipe‑planning ideas">
+          <figcaption><strong>Mind map:</strong> surfaced themes like planning by dates, filters, and a measurement converter.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-crazy8s.png" alt="Crazy 8s sketch sheet with multiple UI ideas">
+          <figcaption><strong>Crazy 8s:</strong> eight quick variations to widen options and avoid early attachment.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-wireflow-low.png" alt="Low‑fidelity wireflow with arrows between screens">
+          <figcaption><strong>Low‑fi wireflow:</strong> Explore → Recipe → Plan → Lists — validate structure first.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-wireflow-high.png" alt="High‑fidelity wireflow with clearer annotations">
+          <figcaption><strong>Hi‑fi wireflow:</strong> refined flows and interactions before componentising.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-paper-prototype.png" alt="Paper prototype boards of key screens">
+          <figcaption><strong>Paper prototypes:</strong> quick checks on copy and layout before hi‑fi.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5. Visual system: type, colours, components, grid -->
+    <section class="card">
+      <h2>Visual system</h2>
+      <div class="grid2">
+        <figure>
+          <img class="caseimg" src="images/food-typography.png" alt="Open Sans type scale">
+          <figcaption>Readable type scale for clear hierarchy.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-components.png" alt="Component system: chips, tabs, nav, buttons">
+          <figcaption>Reusable components for speed and consistency.</figcaption>
+        </figure>
+      </div>
+      <div class="grid2" style="margin-top:12px">
+        <figure>
+          <img class="caseimg" src="images/food-grid-layout.png" alt="8pt spacing grid and layout">
+          <figcaption>8pt spacing grid keeps screens tidy and scannable.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-colors-1.png" alt="Primary colour palette variations">
+          <figcaption>Soft, friendly palette with a warm accent.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. Testing & iteration: five‑second, first‑click heatmap, before/after -->
+    <section class="card">
+      <h2>Testing & iteration</h2>
+      <div class="grid2">
+        <figure>
+          <img class="caseimg" src="images/food-test-5sec.png" alt="Five‑second test on Home">
+          <figcaption>Five‑second test → users recognised Home and key sections fast.</figcaption>
+        </figure>
+        <figure>
+          <img class="caseimg" src="images/food-heatmap.png" alt="First‑click test heatmap">
+          <figcaption>First‑click test → clarified chip labels and increased contrast.</figcaption>
+        </figure>
+      </div>
+      <div class="grid2" style="margin-top:12px">
+        <figure><img class="caseimg" src="images/food-explore-before.png" alt="Explore screen before iteration"><figcaption>Before: noisier filters and spacing.</figcaption></figure>
+        <figure><img class="caseimg" src="images/food-explore-after.png" alt="Explore screen after iteration"><figcaption>After: stronger hierarchy, easier scanning.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 7. User testing videos -->
+    <section class="card">
+      <h2>User testing (videos)</h2>
+      <p>Two short sessions validated comprehension and revealed small copy and hierarchy tweaks.</p>
+      <ul>
+        <li><a href="https://youtu.be/iN4nqQ7XdHY" target="_blank" rel="noopener">User Testing 1 ↗</a></li>
+        <li><a href="https://youtu.be/KfNgIEqfkZw" target="_blank" rel="noopener">User Testing 2 ↗</a></li>
+      </ul>
+    </section>
+
+    <!-- 8. Outcome & prototype embed -->
+    <section class="card">
+      <h2>Outcome</h2>
+      <p>The final prototype simplifies planning into four steps: Explore cuisines, choose a recipe, add ingredients to a list, and schedule dates. The design focuses on clarity and low cognitive load so planning doesn’t feel like a chore.</p>
+      <iframe style="width:100%; height:520px; border:0; border-radius:12px" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/bdoF9tleZ0GjAC96leCaFv/UX_Friday_Food_Planning?node-id=3-5&starting-point-node-id=3%3A5"></iframe>
+    </section>
+
+    <!-- 9. Reflection -->
+    <section class="card">
+      <h2>Reflection</h2>
+      <p>Starting from my own pain points made it easier to spot where the real friction lives. Sketching broadly, testing early, and building a small component system kept iteration fast. Next, I’d explore collaborative planning with housemates and tighter supermarket integrations.</p>
+    </section>
+
+    <p style="margin:24px 0"><a class="btn" href="index.html">← Back to portfolio</a></p>
+  </main>
+</body>
+</html>
